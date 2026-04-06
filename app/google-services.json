@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444117080778",
+    "project_id": "pizzalogin-23d55",
+    "storage_bucket": "pizzalogin-23d55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444117080778:android:7788dd5cee0fd5e9dc3233",
+        "android_client_info": {
+          "package_name": "com.example.pizzalogin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyGyueyvQY1cuB55QlhoN8FmINbUTWr4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
