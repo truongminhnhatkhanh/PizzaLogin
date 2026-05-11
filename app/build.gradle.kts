@@ -52,7 +52,8 @@ dependencies {
     implementation(libs.androidx.credentials.play.services.auth)
     implementation(libs.googleid)
     implementation("androidx.navigation:navigation-compose:2.7.7") // Để chuyển màn hình
-    implementation("com.google.android.gms:play-services-auth:21.0.0") // Để đăng nhập Google
+    implementation("com.google.android.gms:play-services-auth:21.0.0")
+    implementation(libs.firebase.firestore) // Để đăng nhập Google
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
